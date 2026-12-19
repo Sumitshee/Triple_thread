@@ -1,0 +1,4 @@
+batch_id,change_timestamp,operation,production_order_id,vin,plant_code,completion_date,units_produced,actual_hours,rework_hours,defect_count,primary_defect_code,first_pass_flag
+TEST,2026-12-18T09:00:00,INSERT,PO90001,SYNTHCAR00000001,PL01,2026-10-25,1,16.0,0,0,NONE,1
+TEST,2026-12-18T09:00:00,MERGE,PO00001,SYNTHCAR000000001,PL02,2026-10-03,1,15.3,0,0,NONE,1
+TEST,2026-12-18T09:00:00,UPDATE,PO99999,SYNTHCAR000000002,PL01,2026-10-04,1,16.6,0,0,NONE,1
